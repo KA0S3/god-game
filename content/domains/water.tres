@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DomainDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/divine/domain_definition.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/divine/effect_definition.gd" id="2"]
+
+[sub_resource type="Resource" id="Effect_0"]
+script = ExtResource("2")
+title = "Freeze water"
+target_tag = "water"
+result_block = 10
+
+[sub_resource type="Resource" id="Effect_1"]
+script = ExtResource("2")
+title = "Thaw ice"
+target_tag = "ice"
+result_block = 5
+
+[resource]
+script = ExtResource("1")
+id = &"water"
+title = "Water"
+effects = Array[ExtResource("2")]([SubResource("Effect_0"), SubResource("Effect_1")])

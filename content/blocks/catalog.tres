@@ -1,0 +1,141 @@
+[gd_resource type="Resource" script_class="BlockCatalog" format=3]
+
+[ext_resource type="Script" path="res://scripts/world/block_catalog.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/world/block_definition.gd" id="2"]
+
+[sub_resource type="Resource" id="Block_1"]
+script = ExtResource("2")
+id = 1
+title = "Grass"
+color = Color(0.41569, 0.54118, 0.31765, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("terrain", "organic", "solid")
+
+[sub_resource type="Resource" id="Block_2"]
+script = ExtResource("2")
+id = 2
+title = "Earth"
+color = Color(0.59608, 0.43137, 0.32941, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("terrain", "soil", "solid")
+
+[sub_resource type="Resource" id="Block_3"]
+script = ExtResource("2")
+id = 3
+title = "Stone"
+color = Color(0.53725, 0.54902, 0.56863, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("terrain", "mineral", "solid")
+
+[sub_resource type="Resource" id="Block_4"]
+script = ExtResource("2")
+id = 4
+title = "Sand"
+color = Color(0.83137, 0.70980, 0.51373, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("terrain", "sand", "solid")
+
+[sub_resource type="Resource" id="Block_5"]
+script = ExtResource("2")
+id = 5
+title = "Water"
+color = Color(0.20784, 0.43529, 0.54902, 1)
+solid = false
+opaque = false
+tags = PackedStringArray("water", "fluid")
+
+[sub_resource type="Resource" id="Block_6"]
+script = ExtResource("2")
+id = 6
+title = "Timber"
+color = Color(0.45490, 0.33725, 0.24706, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("organic", "wood", "solid")
+
+[sub_resource type="Resource" id="Block_7"]
+script = ExtResource("2")
+id = 7
+title = "Leaves"
+color = Color(0.32157, 0.49412, 0.40784, 1)
+solid = false
+opaque = false
+tags = PackedStringArray("organic", "foliage")
+
+[sub_resource type="Resource" id="Block_8"]
+script = ExtResource("2")
+id = 8
+title = "Planks"
+color = Color(0.77255, 0.56863, 0.37647, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("wood", "solid")
+
+[sub_resource type="Resource" id="Block_9"]
+script = ExtResource("2")
+id = 9
+title = "Brick"
+color = Color(0.68235, 0.42353, 0.33725, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("masonry", "solid")
+
+[sub_resource type="Resource" id="Block_10"]
+script = ExtResource("2")
+id = 10
+title = "Ice"
+color = Color(0.63922, 0.83529, 0.87451, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("ice", "solid")
+
+[sub_resource type="Resource" id="Block_11"]
+script = ExtResource("2")
+id = 11
+title = "Basalt"
+color = Color(0.32549, 0.32549, 0.38824, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("terrain", "mineral", "solid")
+
+[sub_resource type="Resource" id="Block_12"]
+script = ExtResource("2")
+id = 12
+title = "Starstone"
+color = Color(0.43922, 0.77647, 0.70980, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("anchor", "solid")
+
+[sub_resource type="Resource" id="Block_13"]
+script = ExtResource("2")
+id = 13
+title = "Glass"
+color = Color(0.74118, 0.84706, 0.78824, 1)
+solid = true
+opaque = false
+tags = PackedStringArray("glass", "solid")
+
+[sub_resource type="Resource" id="Block_14"]
+script = ExtResource("2")
+id = 14
+title = "Charcoal"
+color = Color(0.28235, 0.27451, 0.29020, 1)
+solid = true
+opaque = true
+tags = PackedStringArray("charcoal", "solid")
+
+[sub_resource type="Resource" id="Block_15"]
+script = ExtResource("2")
+id = 15
+title = "Seeded earth"
+color = Color(0.367, 0.489, 0.289, 1)
+tags = PackedStringArray("terrain", "organic", "solid")
+
+[resource]
+script = ExtResource("1")
+blocks = Array[ExtResource("2")]([SubResource("Block_1"), SubResource("Block_2"), SubResource("Block_3"), SubResource("Block_4"), SubResource("Block_5"), SubResource("Block_6"), SubResource("Block_7"), SubResource("Block_8"), SubResource("Block_9"), SubResource("Block_10"), SubResource("Block_11"), SubResource("Block_12"), SubResource("Block_13"), SubResource("Block_14"), SubResource("Block_15")])

@@ -1,0 +1,39 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/game_world.gd" id="1"]
+[ext_resource type="Resource" path="res://content/blocks/catalog.tres" id="2"]
+[ext_resource type="Script" path="res://scripts/divine/domain_definition.gd" id="3"]
+[ext_resource type="Resource" path="res://content/domains/earth.tres" id="4"]
+[ext_resource type="Resource" path="res://content/domains/water.tres" id="5"]
+[ext_resource type="Resource" path="res://content/domains/flame.tres" id="6"]
+[ext_resource type="Resource" path="res://content/domains/life.tres" id="7"]
+
+[sub_resource type="Environment" id="Environment"]
+background_mode = 1
+background_color = Color(0.105, 0.15, 0.176, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.74, 0.86, 0.89, 1)
+ambient_light_energy = 0.43
+tonemap_mode = 0
+
+[node name="TheUnremembered" type="Node3D"]
+script = ExtResource("1")
+catalog = ExtResource("2")
+domains = Array[ExtResource("3")]([ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")])
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-58, -42, 0)
+light_color = Color(1, 0.91, 0.76, 1)
+light_energy = 0.87
+shadow_enabled = true
+directional_shadow_max_distance = 100.0
+
+[node name="Camera" type="Camera3D" parent="."]
+projection = 1
+size = 25.0
+near = 0.1
+far = 170.0
+current = true

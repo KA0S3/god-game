@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DomainDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/divine/domain_definition.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/divine/effect_definition.gd" id="2"]
+
+[sub_resource type="Resource" id="Effect_0"]
+script = ExtResource("2")
+title = "Green the soil"
+target_tag = "soil"
+result_block = 1
+
+[sub_resource type="Resource" id="Effect_1"]
+script = ExtResource("2")
+title = "Seed the soil"
+target_tag = "soil"
+result_block = 15
+
+[resource]
+script = ExtResource("1")
+id = &"life"
+title = "Life"
+effects = Array[ExtResource("2")]([SubResource("Effect_0"), SubResource("Effect_1")])

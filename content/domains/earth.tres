@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DomainDefinition" format=3]
+
+[ext_resource type="Script" path="res://scripts/divine/domain_definition.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/divine/effect_definition.gd" id="2"]
+
+[sub_resource type="Resource" id="Effect_0"]
+script = ExtResource("2")
+title = "Lithify soil"
+target_tag = "soil"
+result_block = 3
+
+[sub_resource type="Resource" id="Effect_1"]
+script = ExtResource("2")
+title = "Temper stone"
+target_tag = "mineral"
+result_block = 11
+
+[resource]
+script = ExtResource("1")
+id = &"earth"
+title = "Earth"
+effects = Array[ExtResource("2")]([SubResource("Effect_0"), SubResource("Effect_1")])
